@@ -3,49 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gatewarden</title>
+<title>Serkan Kaya — Games</title>
 <link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <style>
-  :root { color-scheme: light dark; --gold: #d9a441; }
+  :root { color-scheme: light dark; --gold: #d9a441; --accent: #0a84ff; }
   body { font: 16px/1.7 -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
          max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1d1d1f; background: #fff; }
   header { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
   header img { width: 84px; height: 84px; border-radius: 20px; }
   h1 { font-size: 30px; margin: 0; }
-  h2 { font-size: 19px; margin: 30px 0 8px; }
+  h2 { font-size: 22px; margin: 0; }
+  h3 { font-size: 19px; margin: 30px 0 8px; }
   .meta { color: #666; margin: 4px 0 0; font-size: 14px; }
   p { margin: 10px 0; }
+  .game { padding: 26px 0; border-top: 1px solid #e3e3e8; margin-top: 26px; }
+  .game-head { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
+  .game-head img { width: 84px; height: 84px; border-radius: 20px; }
   .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .links a { display: inline-block; padding: 9px 14px; border-radius: 9px; text-decoration: none;
              border: 1px solid #c9c9cf; color: #0a58ca; }
   .links a:hover { border-color: var(--gold); }
+  .links a.play { border: 0; padding: 0; background: transparent; display: inline-flex; align-items: center; }
+  .links a.play img { height: 56px; width: auto; display: block; }
   a { color: #0a58ca; }
   footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid #e3e3e8; color: #666; font-size: 14px; }
   @media (prefers-color-scheme: dark) {
     body { color: #e8e8ed; background: #111; }
     .meta, footer { color: #a1a1a6; } a, .links a { color: #7ab7ff; }
-    .links a { border-color: #3a3a40; } footer { border-top-color: #2c2c31; }
+    .links a { border-color: #3a3a40; } footer, .game { border-color: #2c2c31; }
   }
 </style>
 </head>
 <body>
 <header>
-  <img src="./icon-192.png" alt="Gatewarden icon" width="84" height="84">
   <div>
-    <h1>Gatewarden</h1>
-    <p class="meta">Medieval tower defense and city building</p>
+    <h1>Serkan Kaya — Games</h1>
+    <p class="meta">Indie mobile games for Android and iOS</p>
   </div>
 </header>
 
-<p>Gatewarden is a low-poly medieval game for Android and iOS. Build and upgrade your castle, gather resources, raise heroes and towers, and defend the gate against endless waves of enemies.</p>
+<section class="game" id="gatewarden">
+  <div class="game-head">
+    <img src="./icon-192.png" alt="Gatewarden icon" width="84" height="84">
+    <div>
+      <h2>Gatewarden</h2>
+      <p class="meta">Medieval tower defense and city building</p>
+    </div>
+  </div>
+  <p>Gatewarden is a low-poly medieval game for Android and iOS. Build and upgrade your castle, gather resources, raise heroes and towers, and defend the gate against endless waves of enemies.</p>
+  <div class="links">
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.lowerdash.game.gatewarden" target="_blank" rel="noopener">
+      <img src="./google-play-badge.png" alt="Get it on Google Play" width="145" height="56">
+    </a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Service</a>
+  </div>
+  <p class="meta">The privacy policy and terms pages are available in 10 languages and open in your device language.</p>
+</section>
 
-<div class="links">
-  <a href="./privacy.html">Privacy Policy</a>
-  <a href="./terms.html">Terms of Service</a>
-</div>
-
-<p class="meta">The privacy policy and terms pages are available in 10 languages and open in your device language.</p>
+<section class="game" id="sudoku-miso">
+  <div class="game-head">
+    <img src="./sudoku-miso/icon-192.png" alt="Sudoku Miso icon" width="84" height="84">
+    <div>
+      <h2>Sudoku Miso</h2>
+      <p class="meta">Classic Daily Logic Puzzle</p>
+    </div>
+  </div>
+  <p>Sudoku Miso is a classic 9&times;9 Sudoku game for Android and iOS with Miso the cat. Solve daily puzzles, track your streak, use hints and notes, and play across four difficulty levels.</p>
+  <div class="links">
+    <a href="./sudoku-miso/privacy.html">Privacy Policy</a>
+    <a href="./sudoku-miso/terms.html">Terms of Service</a>
+  </div>
+  <p class="meta">The privacy policy and terms pages are available in 28 languages and open in your device language.</p>
+</section>
 
 <footer>
   Support: <a href="mailto:serkankayatr212@gmail.com">serkankayatr212@gmail.com</a> · © 2026 Serkan Kaya
